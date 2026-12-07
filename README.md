@@ -524,6 +524,7 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 #### 检测网站
 - [whoer](https://whoer.net/zh)
 - [browserscan](https://www.browserscan.net/)
+- [IPPure](https://ippure.com/) — IP 地址、纯净度、风险、指纹，以及 VPN、WebRTC、DNS 泄露检测
 
 #### 文章
 - [源码级反爬虫 Chromium：深度解析 CloakBrowser 的 57 个 C++ 指纹补丁与下一代浏览器伪装架构](https://www.chenxutan.com/d/2291.html)
