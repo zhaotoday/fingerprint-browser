@@ -604,7 +604,7 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 
 #### 资源集合
 
-> 以下 GitHub 仓库补充了 Star 与简介，统计于 2026-12-06，各列表内按 Star 从高到低排列。链接已跟随仓库跳转更新到当前地址。
+> 以下 GitHub 仓库补充了 Star 与简介，统计于 2026-12-14，各列表内按 Star 从高到低排列。链接已跟随仓库跳转更新到当前地址。
 
 - [untidetect-tools](https://github.com/TheGP/untidetect-tools) ⭐ 2,094 — 反检测工具、浏览器、验证码求解与接码服务清单
 - [2025年排名前30的指纹浏览器汇总（最新整理）](https://github.com/pukaranda1/zhiwenliulanqi) ⭐ 211 — 指纹浏览器产品汇总
@@ -615,17 +615,17 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 
 #### 开源
 
-> 各分类内按 Star 从高到低排列，统计于 2026-12-06。
+> 各分类内按 Star 从高到低排列，统计于 2026-12-14。
 
 ##### 指纹 / 反检测浏览器（成品）
 
-- [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) ⭐ 35,504 — 隐身 Chromium，源码级指纹补丁，可直接替换 Playwright，并带 50 多项机器人检测测试
-- [Camoufox](https://github.com/daijro/camoufox) ⭐ 14,222 — 反检测浏览器
-- [bb-browser](https://github.com/epiral/bb-browser) ⭐ 6,263 — 通过 CLI 和 MCP 让 AI Agent 操控本机已登录的 Chrome
+- [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) ⭐ 35,845 — 隐身 Chromium，源码级指纹补丁，可直接替换 Playwright，并带 50 多项机器人检测测试
+- [Camoufox](https://github.com/daijro/camoufox) ⭐ 14,492 — 反检测浏览器
+- [bb-browser](https://github.com/epiral/bb-browser) ⭐ 6,264 — 通过 CLI 和 MCP 让 AI Agent 操控本机已登录的 Chrome
 - [VirtualBrowser](https://github.com/Virtual-Browser/VirtualBrowser) ⭐ 3,320 — 免费反指纹浏览器
-- [BotBrowser](https://github.com/botswin/BotBrowser) ⭐ 2,684 — 统一指纹防护的隐私浏览器内核，针对 Cloudflare、Akamai、Kasada、DataDome、PerimeterX 等检测
-- [Ant-Browser](https://github.com/black-ant/Ant-Browser) ⭐ 2,305 — 指纹浏览器
-- [GeekezBrowser](https://github.com/EchoHS/GeekezBrowser) ⭐ 1,186 — 基于 Electron、Puppeteer 与 Xray-core 的指纹浏览器
+- [BotBrowser](https://github.com/botswin/BotBrowser) ⭐ 2,690 — 统一指纹防护的隐私浏览器内核，针对 Cloudflare、Akamai、Kasada、DataDome、PerimeterX 等检测
+- [Ant-Browser](https://github.com/black-ant/Ant-Browser) ⭐ 2,329 — 指纹浏览器
+- [GeekezBrowser](https://github.com/EchoHS/GeekezBrowser) ⭐ 1,191 — 基于 Electron、Puppeteer 与 Xray-core 的指纹浏览器
 - [undetectable-fingerprint-browser](https://github.com/itbrowser-net/undetectable-fingerprint-browser) ⭐ 877 — 开源指纹伪装方案，对标 Multilogin、Incogniton 和 Kameleo，可配合 Selenium、Playwright 与 Puppeteer
 - [OpenBrowser](https://github.com/sheying2013/OpenBrowser) ⭐ 816 — 本地指纹浏览器，支持多环境、代理、同步与 RPA
 - [camofox-browser](https://github.com/redf0x1/camofox-browser) ⭐ 462 — 基于 Camoufox 的反检测浏览器服务，提供 REST API
@@ -634,16 +634,16 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 - [Open-Anti-Browser](https://github.com/Wtcity22/Open-Anti-Browser) ⭐ 90 — 支持 Chrome 与 Firefox 的开源指纹浏览器
 - [luna-browser](https://github.com/musiclover789/luna-browser) ⭐ 58 — 抗指纹浏览器及相关文档
 - [antidetect-browser](https://github.com/hisune/antidetect-browser) ⭐ 0 — 指纹浏览器（防关联浏览器）资源整理
-- [Fingerprint-Browser](https://github.com/gihugui/Fingerprint-Browser) — 仓库当前无法访问
-- [FingerPrintJSBrowser](https://github.com/LoseNine/FingerPrintJSBrowser) — 仓库当前无法访问
-- [firefox-fingerprintBrowser](https://github.com/LoseNine/firefox-fingerprintBrowser) — 仓库当前无法访问
 - [ruyiBrowser](https://github.com/LoseNine/ruyiBrowser) — 仓库当前无法访问
 - [social-browser](https://github.com/absunstar/social-browser) — 仓库当前无法访问
 - [YSbrowser](https://github.com/selfshore/YSbrowser) — 仓库当前无法访问
+- [Fingerprint-Browser](https://github.com/gihugui/Fingerprint-Browser) — 仓库当前无法访问
+- [FingerPrintJSBrowser](https://github.com/LoseNine/FingerPrintJSBrowser) — 仓库当前无法访问
+- [firefox-fingerprintBrowser](https://github.com/LoseNine/firefox-fingerprintBrowser) — 仓库当前无法访问
 
 ##### 指纹 Chromium / 内核源码级定制
 
-- [fingerprint-chromium](https://github.com/adryfish/fingerprint-chromium) ⭐ 3,354 — 基于 Ungoogled Chromium 的开源指纹浏览器
+- [fingerprint-chromium](https://github.com/adryfish/fingerprint-chromium) ⭐ 3,379 — 基于 Ungoogled Chromium 的开源指纹浏览器
 - [Chrome Power](https://github.com/zmzimpl/chrome-power-chromium) ⭐ 140 — chrome-power 修改过的 Chromium 源码
 - [Venom-aoman](https://github.com/z-bool/Venom-aoman) ⭐ 109 — 通过伪造浏览器环境绕过部分限制的去指纹浏览器
 - [openFpchromium](https://github.com/FPEsocrter/openFpchromium) ⭐ 57 — 开源指纹浏览器的 Chromium 开发资料
@@ -654,7 +654,7 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 - [ladybird](https://github.com/LadybirdBrowser/ladybird) ⭐ 70,675 — 真正独立实现的网页浏览器
 - [Lightpanda Browser](https://github.com/lightpanda-io/browser) ⭐ 42,920 — 面向 AI 与自动化的无头浏览器
 - [miniblink49](https://github.com/weolar/miniblink49) ⭐ 7,845 — 轻量 Blink 内核，用于在应用里嵌入 HTML 界面
-- [cef](https://github.com/chromiumembedded/cef) ⭐ 4,932 — 把 Chromium 嵌入其他应用的框架
+- [cef](https://github.com/chromiumembedded/cef) ⭐ 4,947 — 把 Chromium 嵌入其他应用的框架
 - [mini_chromium](https://github.com/chromium/mini_chromium) ⭐ 314 — 从 Chromium 抽出的少量底层基础例程
 - [miniblink132](https://github.com/weolar/miniblink132) ⭐ 54 — 轻量浏览器内核
 - [miniblink](https://miniblink.net/index.html) — 轻量浏览器内核官网，源码见 miniblink49 与 miniblink132
@@ -669,42 +669,42 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 
 ##### 常规 / 隐私浏览器
 
-- [brave-browser](https://github.com/brave/brave-browser) ⭐ 24,410 — 覆盖 Android、iOS、Linux、macOS 与 Windows 的浏览器
+- [brave-browser](https://github.com/brave/brave-browser) ⭐ 24,464 — 覆盖 Android、iOS、Linux、macOS 与 Windows 的浏览器
 - [helium](https://github.com/imputnet/helium) ⭐ 23,408 — 注重隐私、速度和不掺私货的网页浏览器
 - [minbrowser](https://github.com/minbrowser/min) ⭐ 9,278 — 注重速度与隐私的轻量浏览器
-- [iceraven-browser](https://github.com/fork-maintainers/iceraven-browser) ⭐ 6,621 — Iceraven 浏览器
+- [iceraven-browser](https://github.com/fork-maintainers/iceraven-browser) ⭐ 6,640 — Iceraven 浏览器
 
 ##### 浏览器自动化 / 反检测自动化框架
 
-- [stagehand](https://github.com/browserbase/stagehand) ⭐ 26,267 — 用来提取网页数据并与页面交互的 SDK，可从 Claude Code、Codex 等助手接入（官网 [stagehand.dev](https://www.stagehand.dev/)）
+- [stagehand](https://github.com/browserbase/stagehand) ⭐ 26,314 — 用来提取网页数据并与页面交互的 SDK，可从 Claude Code、Codex 等助手接入（官网 [stagehand.dev](https://www.stagehand.dev/)）
 - [automa](https://github.com/AutomaApp/automa) ⭐ 21,731 — 用积木流程自动化操作浏览器的扩展
 - [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) ⭐ 13,310 — 覆盖端到端测试、网页抓取与隐身模式的浏览器自动化框架
 - [undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) ⭐ 12,925 — 用于降低自动化特征的 Selenium ChromeDriver
 - [steel-browser](https://github.com/steel-dev/steel-browser) ⭐ 8,069 — 面向 AI Agent 的开源浏览器 API 与沙箱
-- [pydoll](https://github.com/autoscrape-labs/pydoll) ⭐ 7,163 — 不依赖 WebDriver 的 Chromium 自动化库
-- [browser-act/skills](https://github.com/browser-act/skills) ⭐ 6,466 — 面向 AI Agent 的浏览器自动化命令行，可穿过反机器人拦截，卡住时交给人工，并支持并行多任务和多账号隔离
+- [pydoll](https://github.com/autoscrape-labs/pydoll) ⭐ 7,175 — 不依赖 WebDriver 的 Chromium 自动化库
+- [browser-act/skills](https://github.com/browser-act/skills) ⭐ 6,505 — 面向 AI Agent 的浏览器自动化命令行，可穿过反机器人拦截，卡住时交给人工，并支持并行多任务和多账号隔离
 - [nodriver](https://github.com/ultrafunkamsterdam/nodriver) ⭐ 4,986 — undetected-chromedriver 的后续项目，用于网页自动化
-- [chrome-remote-interface](https://github.com/cyrus-and/chrome-remote-interface) ⭐ 4,557 — Node.js 的 Chrome DevTools 协议接口
+- [chrome-remote-interface](https://github.com/cyrus-and/chrome-remote-interface) ⭐ 4,558 — Node.js 的 Chrome DevTools 协议接口
 - [invisible_playwright](https://github.com/oss-invisible/playwright) ⭐ 2,611 — 带隐身指纹的 Playwright
 - [patchright-nodejs](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-nodejs) ⭐ 820 — 反检测向的 Playwright Node.js 版本
-- [cyCronet](https://github.com/2833844911/cyCronet) ⭐ 242 — 基于 Cronet 模拟 Chrome 请求协议指纹的 HTTP 客户端，可自定义 TLS 套件和代理，用法接近 requests
-- [chromium-bidi](https://github.com/GoogleChromeLabs/chromium-bidi) ⭐ 179 — Chromium 的 WebDriver BiDi 实现
+- [cyCronet](https://github.com/2833844911/cyCronet) ⭐ 243 — 基于 Cronet 模拟 Chrome 请求协议指纹的 HTTP 客户端，可自定义 TLS 套件和代理，用法接近 requests
+- [chromium-bidi](https://github.com/GoogleChromeLabs/chromium-bidi) ⭐ 178 — Chromium 的 WebDriver BiDi 实现
 - [undetected-browser](https://github.com/AlloryDante/undetected-browser) ⭐ 141 — 加强了反检测处理的 Puppeteer 实现
-- [antidetect](https://github.com/brodev3/antidetect) ⭐ 115 — 管理反检测浏览器配置的命令行工具
+- [antidetect](https://github.com/brodev3/antidetect) ⭐ 116 — 管理反检测浏览器配置的命令行工具
 - [botbrowser-mcp](https://github.com/tonwe/botbrowser-mcp) ⭐ 3 — 仓库未填写简介
 - [AutoWK](https://github.com/LoseNine/AutoWK) — 仓库当前无法访问
 
 ##### 自动化 + 指纹注入（with-fingerprints 系列）
 
-- [puppeteer-with-fingerprints](https://github.com/bablosoft/puppeteer-with-fingerprints) ⭐ 460 — 带指纹替换的 Puppeteer 自动化封装
+- [puppeteer-with-fingerprints](https://github.com/bablosoft/puppeteer-with-fingerprints) ⭐ 459 — 带指纹替换的 Puppeteer 自动化封装
 - [playwright-with-fingerprints](https://github.com/bablosoft/playwright-with-fingerprints) ⭐ 347 — 带指纹替换的 Playwright 自动化封装
 - [browser-with-fingerprints](https://github.com/bablosoft/browser-with-fingerprints) ⭐ 247 — 带指纹替换的浏览器自动化封装
-- [selenium-with-fingerprints](https://github.com/bablosoft/selenium-with-fingerprints) ⭐ 134 — 带指纹替换的 Selenium 自动化封装
+- [selenium-with-fingerprints](https://github.com/bablosoft/selenium-with-fingerprints) ⭐ 135 — 带指纹替换的 Selenium 自动化封装
 
 ##### 指纹生成 / 伪造库 / 数据集
 
-- [fingerprint-suite](https://github.com/apify/fingerprint-suite) ⭐ 2,696 — 用于爬虫匿名化的浏览器指纹工具集
-- [browserforge](https://github.com/daijro/browserforge) ⭐ 1,311 — 智能生成浏览器请求头与指纹
+- [fingerprint-suite](https://github.com/apify/fingerprint-suite) ⭐ 2,706 — 用于爬虫匿名化的浏览器指纹工具集
+- [browserforge](https://github.com/daijro/browserforge) ⭐ 1,310 — 智能生成浏览器请求头与指纹
 - [user-agents](https://github.com/intoli/user-agents) ⭐ 1,194 — 按日更新数据的随机 User-Agent 生成库
 - [simprint](https://github.com/Simprint/simprint) ⭐ 712 — 开源指纹浏览器与可编程浏览器工作区
 - [chrome-fingerprints](https://github.com/Vinyzu/chrome-fingerprints) ⭐ 303 — 约 1 万条 Windows Chrome 指纹数据集
@@ -712,10 +712,10 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 
 ##### 指纹检测 / 分析工具
 
-- [FingerprintJS](https://github.com/fingerprintjs/fingerprintjs) ⭐ 28,899 — 免费开源的浏览器指纹识别库
-- [creepjs](https://github.com/abrahamjuliot/creepjs) ⭐ 2,565 — 设备与浏览器指纹检测页面
+- [FingerprintJS](https://github.com/fingerprintjs/fingerprintjs) ⭐ 28,969 — 免费开源的浏览器指纹识别库
+- [creepjs](https://github.com/abrahamjuliot/creepjs) ⭐ 2,569 — 设备与浏览器指纹检测页面
 - [browser](https://github.com/mumuy/browser) ⭐ 1,893 — User-Agent 分析与浏览器识别工具
-- [fpscanner](https://github.com/antoinevastel/fpscanner) ⭐ 806 — 可自托管的浏览器指纹与机器人检测
+- [fpscanner](https://github.com/antoinevastel/fpscanner) ⭐ 807 — 可自托管的浏览器指纹与机器人检测
 - [trustdevice-js](https://github.com/trustdecision/trustdevice-js) ⭐ 287 — 开源浏览器设备指纹库
 - [DeviceJs](https://github.com/skillnull/DeviceJs) ⭐ 257 — 获取设备信息并生成浏览器指纹的 JS 库
 - [get-browser-fingerprint](https://github.com/damianobarbati/get-browser-fingerprint) ⭐ 164 — 仓库未填写简介
@@ -725,9 +725,9 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 
 ##### 多开 / 环境 / 配置管理
 
-- [donutbrowser](https://github.com/donutbrowser/donutbrowser) ⭐ 4,747 — 主打隐私的反检测浏览器
+- [donutbrowser](https://github.com/donutbrowser/donutbrowser) ⭐ 4,993 — 主打隐私的反检测浏览器
 - [Chrome Power](https://github.com/zmzimpl/chrome-power-app) ⭐ 1,554 — 开源的多 Chrome 管理工具
-- [Chrome-Manager](https://github.com/devilflasher/Chrome-Manager) ⭐ 750 — Chrome 多窗口打开、排列与同步工具
+- [Chrome-Manager](https://github.com/devilflasher/Chrome-Manager) ⭐ 754 — Chrome 多窗口打开、排列与同步工具
 - [ChromiumManager](https://github.com/vtumi/ChromiumManager) ⭐ 152 — 带指纹伪装、代理与 Cookie 同步的多环境浏览器管理
 - [camoufox-profile-manager](https://github.com/polyackiy/camoufox-profile-manager) ⭐ 110 — 基于 Camoufox 的自托管反检测配置管理器
 - [by-chrome-app](https://github.com/bysstudio/by-chrome-app) ⭐ 87 — 指纹浏览器多开、代理与窗口同步管理
@@ -741,27 +741,27 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 ##### 远程 / 云浏览器
 
 - [neko](https://github.com/m1k1o/neko) ⭐ 22,769 — 用 Docker 自托管、通过 WebRTC 访问的虚拟浏览器
-- [BrowserBox](https://github.com/BrowserBox/BrowserBox) ⭐ 3,937 — 面向受监管企业、AI 和智能体微任务的安全浏览器基础设施
+- [BrowserBox](https://github.com/BrowserBox/BrowserBox) ⭐ 3,941 — 面向受监管企业、AI 和智能体微任务的安全浏览器基础设施
 
 ##### 代理 / IP / 网络工具
 
 - [MyIP](https://github.com/jason5ng32/MyIP) ⭐ 12,497 — IP 工具箱：查地址和地理位置，检测 WebRTC / DNS 泄漏、浏览器指纹、网站可用性和网速
 - [ip-info-api](https://github.com/ihmily/ip-info-api) ⭐ 1,569 — 免鉴权的免费 IP 信息查询接口集合
 - [zhuzhai-ip](https://github.com/sc8940020/zhuzhai-ip) ⭐ 208 — 住宅代理 IP 资料整理
-- [ispip](https://github.com/gsyunip/ispip) — 仓库当前无法访问
 - [socks5-proxy](https://github.com/assez/socks5-proxy) — 仓库当前无法访问
+- [ispip](https://github.com/gsyunip/ispip) — 仓库当前无法访问
 
 ##### 网络测速工具
 
 - [speedtest](https://github.com/librespeed/speedtest) ⭐ 15,347 — 可自托管的 HTML5 网速测试，支持 PHP、Node 和多服务器
 - [Speed-Test](https://github.com/openspeedtest/Speed-Test) ⭐ 3,889 — 基于 HTML5 的开源网速测试
-- [speedtest](https://github.com/cloudflare/speedtest) ⭐ 787 — 针对 Cloudflare 边缘网络的测速组件
+- [speedtest](https://github.com/cloudflare/speedtest) ⭐ 788 — 针对 Cloudflare 边缘网络的测速组件
 
 ##### 数据取证 / 调试 / 协议分析
 
 - [HackBrowserData](https://github.com/moonD4rk/HackBrowserData) ⭐ 14,779 — 从多种浏览器导出密码、Cookie 与历史记录的取证工具，面向授权安全研究
 - [hindsight](https://github.com/RyanDFIR/hindsight) ⭐ 1,574 — Chrome、Chromium 与 Firefox 的浏览器取证工具
-- [debugger-protocol-viewer](https://github.com/ChromeDevTools/debugger-protocol-viewer) ⭐ 901 — Chrome DevTools 协议文档站
+- [debugger-protocol-viewer](https://github.com/ChromeDevTools/debugger-protocol-viewer) ⭐ 904 — Chrome DevTools 协议文档站
 - [AI_JS_DEBUGGER](https://github.com/Valerian7/AI_JS_DEBUGGER) ⭐ 773 — 基于 Chrome DevTools 协议的 JavaScript 逆向分析工具
 - [chromium-ipc-sniffer](https://github.com/tomer8007/chromium-ipc-sniffer) ⭐ 422 — 抓取 Windows 上 Chromium 进程间通信的工具
 
