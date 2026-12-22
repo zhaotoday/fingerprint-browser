@@ -615,7 +615,7 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 
 #### 开源
 
-> 各分类内按 Star 从高到低排列，统计于 2026-12-21。
+> 各分类内按 Star 从高到低排列，统计于 2026-12-21，部分项目更新于 2026-12-22。
 
 ##### 指纹 / 反检测浏览器（成品）
 
@@ -624,15 +624,19 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 - [bb-browser](https://github.com/epiral/bb-browser) ⭐ 6,262 — 通过 CLI 和 MCP 让 AI Agent 操控本机已登录的 Chrome
 - [VirtualBrowser](https://github.com/Virtual-Browser/VirtualBrowser) ⭐ 3,346 — 免费反指纹浏览器
 - [BotBrowser](https://github.com/botswin/BotBrowser) ⭐ 2,694 — 统一指纹防护的隐私浏览器内核，针对 Cloudflare、Akamai、Kasada、DataDome、PerimeterX 等检测
-- [Ant-Browser](https://github.com/black-ant/Ant-Browser) ⭐ 2,373 — 指纹浏览器
+- [Ant-Browser](https://github.com/black-ant/Ant-Browser) ⭐ 2,382 — 指纹浏览器
+- [ShardBrowser](https://github.com/ProxyShard/ShardBrowser) ⭐ 2,040 — 开源反检测浏览器启动器，在引擎层做指纹伪装，内置 220+ 设备配置
 - [GeekezBrowser](https://github.com/EchoHS/GeekezBrowser) ⭐ 1,191 — 基于 Electron、Puppeteer 与 Xray-core 的指纹浏览器
 - [undetectable-fingerprint-browser](https://github.com/itbrowser-net/undetectable-fingerprint-browser) ⭐ 881 — 开源指纹伪装方案，对标 Multilogin、Incogniton 和 Kameleo，可配合 Selenium、Playwright 与 Puppeteer
 - [OpenBrowser](https://github.com/sheying2013/OpenBrowser) ⭐ 855 — 本地指纹浏览器，支持多环境、代理、同步与 RPA
 - [camofox-browser](https://github.com/redf0x1/camofox-browser) ⭐ 467 — 基于 Camoufox 的反检测浏览器服务，提供 REST API
 - [XChrome](https://github.com/chanawudi/XChrome) ⭐ 295 — 开源指纹浏览器，支持指纹隔离、群控、脚本与 API
 - [kameleo](https://github.com/kameleo-io/kameleo) ⭐ 231 — 面向抓取与自动化的反检测浏览器，在 Chromium 和 Firefox 引擎层伪装指纹，可自托管和 Docker，并接入 Selenium、Playwright 与 Puppeteer
+- [foxprofile](https://github.com/chienbm98/foxprofile) ⭐ 230 — 开源反检测浏览器配置管理器，隔离指纹、Cookie 和代理，支持 Camoufox、Chrome、REST API 与 MCP
 - [Open-Anti-Browser](https://github.com/Wtcity22/Open-Anti-Browser) ⭐ 93 — 支持 Chrome 与 Firefox 的开源指纹浏览器
+- [AntidetectBrowserSolution](https://github.com/MaestroOfAutomation/AntidetectBrowserSolution) ⭐ 69 — 基于 Chromium 的指纹浏览器，提供 Python 库和图形化配置管理界面
 - [luna-browser](https://github.com/musiclover789/luna-browser) ⭐ 58 — 抗指纹浏览器及相关文档
+- [ghostfox](https://github.com/autokeren/ghostfox) ⭐ 28 — 基于 Gecko 的 AI Agent 浏览器，提供 MCP 工具，支持页面下载与界面视觉测试
 - [antidetect-browser](https://github.com/hisune/antidetect-browser) ⭐ 0 — 指纹浏览器（防关联浏览器）资源整理
 - [ruyiBrowser](https://github.com/LoseNine/ruyiBrowser) — 仓库当前无法访问
 - [social-browser](https://github.com/absunstar/social-browser) — 仓库当前无法访问
@@ -786,7 +790,6 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 - [camofox-browser](https://github.com/jo-inc/camofox-browser) ⭐ 12,785 — 面向 AI Agent 的隐身无头浏览器，可替换 Puppeteer / Playwright
 - [google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) ⭐ 11,827 — Chrome 扩展，把 Google 强制的二维码验证改回 6 位短信验证
 - [awesome-vpn](https://github.com/awesome-vpn/awesome-vpn) ⭐ 7,215 — 每日更新的免费代理节点聚合，包含 vmess、vless、trojan 和 shadowsocks
-- [ShardBrowser](https://github.com/ProxyShard/ShardBrowser) ⭐ 2,035 — 开源反检测浏览器启动器，在引擎层做指纹伪装
 - [ovobrowser](https://github.com/ovobrowsersupport/ovobrowser) ⭐ 1,741 — 在源码层修改指纹的 Chromium 内核
 - [UserAgent-Switcher](https://github.com/ray-lothian/UserAgent-Switcher) ⭐ 1,570 — 可配置的 User-Agent 伪装扩展
 - [jichangtizi-tuijian](https://github.com/Abao130/jichangtizi-tuijian) ⭐ 1,506 — 2026 机场与 Clash 节点测评，覆盖 IEPL/IPLC 专线、晚高峰测速、套餐价格和优惠码
@@ -796,7 +799,6 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 - [xingjiabijichang](https://github.com/Abao130/xingjiabijichang) ⭐ 333 — 2026 性价比机场与低价梯子推荐，每日更新稳定节点
 - [clearcote-browser](https://github.com/clearcotelabs/clearcote-browser) ⭐ 326 — 可从源码构建的隐身 Chromium，在引擎层伪装指纹、去掉谷歌组件，并可直接替换 Playwright
 - [fury-antidetect-browser](https://github.com/furyteamtop/fury-antidetect-browser) ⭐ 278 — 基于 Chromium 158 的开源反检测浏览器，在 C++ 层伪装指纹，按配置管理身份和代理，并内置 MCP
-- [foxprofile](https://github.com/chienbm98/foxprofile) ⭐ 230 — 开源反检测配置管理器，按配置隔离指纹、Cookie 和代理，支持 Camoufox 与 Chrome，并提供桌面端、REST API 和 MCP
 - [persona-studio](https://github.com/TechQaiser/persona-studio) ⭐ 96 — 可自托管的反检测浏览器与配置管理器
 - [BrowseForge](https://github.com/nczz/BrowseForge) ⭐ 71 — 带独立配置、REST API、MCP 与 Playwright 的反检测浏览器工作区
 - [Everything-About-Captchas](https://github.com/TheGP/Everything-About-Captchas) ⭐ 67 — 验证码库、求解器与评分资料清单
