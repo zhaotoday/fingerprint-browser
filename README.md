@@ -6,7 +6,7 @@
 
 #### 收录内容
 
-- **商用指纹浏览器（27 款）**：含 Roxy、紫鸟、AdsPower、比特、Hubstudio、MoreLogin、MostLogin、DICloak、Multilogin、GoLogin、Dolphin Anty、Octo Browser、GeeLark、Linken Sphere、Undetectable、Kameleo、CloakBrowser 等国内外主流产品的核心功能、免费额度、套餐价格、API 与 MCP 支持情况。
+- **商用指纹浏览器（28 款）**：含 Roxy、紫鸟、AdsPower、比特、Hubstudio、MoreLogin、MostLogin、DICloak、Multilogin、GoLogin、Dolphin Anty、Octo Browser、GeeLark、Linken Sphere、Undetectable、Kameleo、CloakBrowser、Zeddro 等国内外主流产品的核心功能、免费额度、套餐价格、API 与 MCP 支持情况。
 - **代理 IP 服务商（28 家）**：含 Rola IP、Proxy-Seller、Bright Data、Oxylabs、Decodo（原 Smartproxy）、快代理、青果网络、IPIDEA、922 Proxy、LunaProxy、PIA Proxy、Kookeey、SOAX、IPRoyal、Webshare、DataImpulse 等动态住宅、静态 ISP、数据中心与移动代理的计费方式与参考单价。
 - **开源项目与技术生态**：涵盖开源反检测浏览器（Camoufox、CloakBrowser、BotBrowser、VirtualBrowser 等）、Chromium 内核指纹定制源码、反检测自动化框架（Patchright、undetected-chromedriver、nodriver、pydoll、SeleniumBase 等）、指纹生成与伪造库（fingerprint-suite、browserforge 等）、指纹检测工具（FingerprintJS、CreepJS、BrowserScan、Whoer 等）以及 Chromium 编译与逆向文章视频。
 
@@ -251,6 +251,13 @@ https://github.com/zhaotoday/fingerprint-browser
 <summary><a href="https://detect.expert/"><strong>VektorT13 (Detect Expert)</strong></a></summary>
 
 由反欺诈专家 Dmytro Momot 打造的反检测生态，核心为基于虚拟机的 Antidetect System（分为面向高复杂度场景的 Personal 定制版，以及包含在订阅中的 Antidetect Premium Edition），配套 IP Auditor 与多维度欺诈分检测器（Checkers）。平台现提供 Free（基础按次检测）、Standard（含每月 2000 次 IP 审计与 10550 次免费检测）及 Premium 订阅（支持 2 台设备的 Antidetect Premium Edition、与 VektorT13 直接沟通及免费检测额度，支持 7 天退款与 Patreon/加密货币支付）。
+
+</details>
+
+<details>
+<summary><a href="https://zeddro.com/"><strong>Zeddro</strong></a></summary>
+
+面向联盟营销、跨境电商与增长团队的多账号指纹浏览器：每个环境具备独立指纹（Canvas、WebGL、WebGPU、Audio、字体、TLS）、Cookies 与代理配置，支持云端会话/标签页同步、环境共享与团队席位、REST API 与 Puppeteer/Playwright 自动化，并内置住宅代理（按 GB 计费、无需外部供应商）及可选 SMS 接码激活。套餐（年付约 8 折）：Free 永久免费版（5 环境、完整指纹防护、桌面客户端与会话同步，SMS 激活可选 +$6.99 一次性）；Solo $7.99/月（25 环境、环境共享、3 条 Workflow、云同步）；Team $19.99/月（150 环境、5 席位、API 接入、15 条 Workflow、含 SMS 激活）；Scale $59.99/月（750 环境、15 席位、无限 Workflow、白标）。支持 Windows、macOS 与 Linux。
 
 </details>
 
