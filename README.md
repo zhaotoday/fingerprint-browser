@@ -234,6 +234,13 @@ https://github.com/zhaotoday/fingerprint-browser
 </details>
 
 <details>
+<summary><a href="https://clearcotelabs.com/"><strong>Clearcote</strong></a></summary>
+
+面向开发者的隐身 Chromium（最新内核 v159），指纹保护直接以补丁写在浏览器引擎层（Canvas、WebGL、音频、字体、硬件信息、TLS 指纹等），而不是注入 JavaScript，因此无头模式下同样有效。`pip install clearcote` / `npm install clearcote` 即可替换 Playwright、Puppeteer（支持 Python / JS / .NET），自带 `humanize=True` 拟人交互，另提供 MCP 服务器、Docker 镜像与桌面版配置文件管理器。定价：开源版免费（无需账号，可从公开源码复现）；免费密钥（最新内核，1 个并发）；Personal $15/月（最多 15 个并发）；Pro $49/月（最多 250 个并发）。支持 Windows、macOS（Apple Silicon）与 Linux。
+
+</details>
+
+<details>
 <summary><a href="https://bablosoft.com/"><strong>Bablosoft (FingerprintSwitcher / BAS)</strong></a></summary>
 
 老牌浏览器自动化生态，包含免费的 BrowserAutomationStudio（可视化编程 + 多线程）与 FingerprintSwitcher 指纹服务（约 5 万真实设备指纹库），可配合 `puppeteer-with-fingerprints` / Playwright / Selenium 使用，支持伪造 Canvas（PerfectCanvas）。定价：Free 免费版（仅支持 Windows Chrome 指纹，每 3 分钟限 1 次请求，无 PerfectCanvas）；Premium $30/1 个月、$60/3 个月（支持全平台、Firefox/Edge/Android/iPhone 指纹、PerfectCanvas 与 FingerprintDetector）。
@@ -630,6 +637,7 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 - [undetectable-fingerprint-browser](https://github.com/itbrowser-net/undetectable-fingerprint-browser) ⭐ 883 — 开源指纹伪装方案，对标 Multilogin、Incogniton 和 Kameleo，可配合 Selenium、Playwright 与 Puppeteer
 - [OpenBrowser](https://github.com/sheying2013/OpenBrowser) ⭐ 863 — 本地指纹浏览器，支持多环境、代理、同步与 RPA
 - [camofox-browser](https://github.com/redf0x1/camofox-browser) ⭐ 472 — 基于 Camoufox 的反检测浏览器服务，提供 REST API
+- [clearcote-browser](https://github.com/clearcotelabs/clearcote-browser) ⭐ 334 — 可从源码构建的隐身 Chromium，在引擎层伪装指纹、去掉谷歌组件，并可直接替换 Playwright
 - [XChrome](https://github.com/chanawudi/XChrome) ⭐ 295 — 开源指纹浏览器，支持指纹隔离、群控、脚本与 API
 - [kameleo](https://github.com/kameleo-io/kameleo) ⭐ 234 — 面向抓取与自动化的反检测浏览器，在 Chromium 和 Firefox 引擎层伪装指纹，可自托管和 Docker，并接入 Selenium、Playwright 与 Puppeteer
 - [foxprofile](https://github.com/chienbm98/foxprofile) ⭐ 232 — 开源反检测浏览器配置管理器，隔离指纹、Cookie 和代理，支持 Camoufox、Chrome、REST API 与 MCP
@@ -796,7 +804,6 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 - [Prism-Browser-Community](https://github.com/DFarm6/Prism-Browser-Community) ⭐ 820 — 基于 Chromium 与 Electron 的本地多配置指纹浏览器
 - [Antibot-Detector](https://github.com/scrapfly/Antibot-Detector) ⭐ 653 — 实时识别反机器人、验证码与指纹方案的工具
 - [xingjiabijichang](https://github.com/Abao130/xingjiabijichang) ⭐ 339 — 2026 性价比机场与低价梯子推荐，每日更新稳定节点
-- [clearcote-browser](https://github.com/clearcotelabs/clearcote-browser) ⭐ 334 — 可从源码构建的隐身 Chromium，在引擎层伪装指纹、去掉谷歌组件，并可直接替换 Playwright
 - [fury-antidetect-browser](https://github.com/furyteamtop/fury-antidetect-browser) ⭐ 301 — 基于 Chromium 158 的开源反检测浏览器，在 C++ 层伪装指纹，按配置管理身份和代理，并内置 MCP
 - [persona-studio](https://github.com/TechQaiser/persona-studio) ⭐ 97 — 可自托管的反检测浏览器与配置管理器
 - [BrowseForge](https://github.com/nczz/BrowseForge) ⭐ 72 — 带独立配置、REST API、MCP 与 Playwright 的反检测浏览器工作区
