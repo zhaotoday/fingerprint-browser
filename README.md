@@ -24,7 +24,7 @@
 ## 收录内容
 
 - **指纹浏览器与配套工具（33 款）**：国内 14 款、国际 19 款，包括 Roxy、飞跨、紫鸟、AdsPower、比特、Multilogin、GoLogin 等。可查各产品的免费额度、套餐价格以及对 API 和 MCP 的支持情况。
-- **代理与网络服务（33 项）**：32 个代理品牌（含历史条目）和 1 款 VPN，可对比动态住宅、静态 ISP、数据中心和移动代理的计费方式，另附移动代理清单。
+- **代理与网络服务（34 项）**：33 个代理品牌（含历史条目）和 1 款 VPN，可对比动态住宅、静态 ISP、数据中心和移动代理的计费方式，另附移动代理清单。
 - **GitHub 与开发资料**：151 个外部仓库，涵盖 Camoucat（原 Camoufox）、CloakBrowser、Chromium 定制、自动化框架、指纹分析、浏览器扩展及网络工具，另有检测网站、文章和视频。
 
 ## 适用人群
@@ -513,6 +513,13 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 <summary><a href="https://ip-cats.com/"><strong>IP Cats</strong></a></summary>
 
 提供不限流量的 ISP 代理，按地区选择。官网列有英国伦敦、美国等选项，部分标价 $8.90，未注明统一租期。
+
+</details>
+
+<details>
+<summary><a href="https://www.flaship.com/?r=market"><strong>FlashIP</strong></a></summary>
+
+提供动态住宅、静态住宅（ISP）、数据中心和移动代理，官网标称 9,000 万+ 真实独享 IP、195+ 个国家地区。官网起价：动态住宅 $1.00/GB、移动 $2.80/GB（均为 1,000GB 套餐价），静态 ISP $7.99/IP/月，数据中心 $4.99/IP/月，价格随地区和租期变化。 [官网定价](https://www.flaship.com/pricing)
 
 </details>
 
