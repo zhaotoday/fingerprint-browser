@@ -392,6 +392,13 @@ Proxy-Seller 为您的各类工作流程提供可靠的代理基础设施：私�
 </details>
 
 <details>
+<summary><a href="https://proxylane.dev/zh-cn"><strong>ProxyLane</strong></a></summary>
+
+主打住宅代理、独享静态原生 ISP 与移动 4G/5G 代理，配套中文界面、反检测浏览器配置导出（AdsPower、Dolphin Anty、Octo 等）与 OAuth 2.1 MCP 接入。住宅池公开称 2,800 万+ IP、覆盖 195 个国家，支持国家、州、城市、邮编、ISP 与 ASN 定向，黏性会话最长 72 小时，已购流量永不过期：按量 1GB $6.50 起，1TB 档 $2.50/GB，5TB 以上 $0.70/GB 起，另有 $1.95 / 350MB 付费试用。独享静态 ISP $3.90/IP/月起（不限流量），移动 4G/5G 按量 1GB $7 起，1TB 档 $3/GB（大客户定制 $1.50/GB 起）。支持 HTTP(S) 与 SOCKS5，付款支持 USDT 等加密货币、银行卡与 PayPal。
+
+</details>
+
+<details>
 <summary><a href="https://proxyempire.io/"><strong>ProxyEmpire</strong></a></summary>
 
 住宅加移动都做，英文 2026 年横评里经常出现，并有按天的不限流量住宅方案。公开价格索引（2026 年 9 月）写按量约 $7/GB，1,000GB 企业档约 $3/GB，更大量级宣传可到 $1/GB 以下。各产品有约 $1.97 的付费试用。
