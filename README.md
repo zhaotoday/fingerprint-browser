@@ -1,32 +1,50 @@
-# 指纹浏览器（防关联浏览器）资源整理
+# 指纹浏览器选型指南：免费额度、代理 IP 价格与开发资源
 
-本项目收集整理指纹浏览器（防关联浏览器 / 反检测浏览器 / Antidetect Browser）与代理 IP 的主流产品、套餐价格、开源项目及开发资料，供多账号管理、自动化开发与选型参考。
+[zhaotoday/fingerprint-browser](https://github.com/zhaotoday/fingerprint-browser) 是一份中文选型指南和资源目录，不是可下载安装的浏览器。这里汇总指纹浏览器（防关联浏览器 / Antidetect Browser）的免费额度、团队套餐和代理 IP 费用，也按用途整理浏览器开发与测试项目。
+
+**资料日期：2027-01-01** · [免费版对比](#免费版能保存多少环境每天能打开几次) · [选型算例](docs/browser-selection.md) · [浏览器套餐](#指纹浏览器) · [代理报价](#代理) · [检测网站](#检测网站) · [开源项目](#开源)
 
 指纹浏览器通常为每个账号分开保存 Cookie、本地存储和浏览器配置，部分产品还可分别设置代理、时区、字体及 Canvas、WebGL 等指纹参数。隔离环境能减少账号混用，但不保证网站无法关联账号。使用前请确认平台规则和数据授权范围。
 
-#### 收录内容
+## 免费版能保存多少环境，每天能打开几次？
+
+保存环境数是能保留多少套配置，每日打开次数是一天能启动多少次，**两者都不代表同时能运行多少个窗口**。例如，Hubstudio 免费版不限环境总数，但每天只能打开 20 次；ixBrowser 免费版可保存 100 个环境，每天可打开 100 次。
+
+以下为 2027-01-01 核对的免费套餐样本。产品名链接到厂商定价页，按名称排列，不是性能排名。
+
+| 产品与来源 | 可保存环境 | 每日打开或启动 | 其他限制或说明 |
+| --- | ---: | ---: | --- |
+| [DICloak](https://dicloak.cn/pricing) | 5 个 | 15 次 | 1 名成员 |
+| [Hubstudio](https://www.hubstudio.cn/pricing/index.html) | 不限 | 20 次 | 官方将成员和云存储标为限免 |
+| [ixBrowser](https://www.ixbrowser.com/en/pricing) | 100 个 | 100 次 | 每日新建 10 个，2 个席位 |
+| [NSTBrowser](https://www.nstbrowser.io/en/pricing) | 500 个 | 30 次 | 按标准环境计算，3 名成员 |
+
+需要每天打开 25 次、同时使用 2 个窗口，或每月只用 6 GB 代理流量？见[浏览器与代理选型算例](docs/browser-selection.md)。
+
+## 收录内容
 
 - **指纹浏览器与配套工具（33 款）**：国内 14 款、国际 19 款，包括 Roxy、飞跨、紫鸟、AdsPower、比特、Multilogin、GoLogin 等，列出免费额度、套餐价格、API 与 MCP 支持情况。
 - **代理与网络服务（33 项）**：32 个代理品牌（含历史条目）和 1 款 VPN，另附移动代理清单。对照动态住宅、静态 ISP、数据中心和移动代理的计费方式。
 - **GitHub 与开发资料**：151 个外部仓库，涵盖 Camoucat（原 Camoufox）、CloakBrowser、Chromium 定制、自动化框架、指纹分析、浏览器扩展及网络工具，另有检测网站、文章和视频。
 
-#### 适用人群
+## 适用人群
 
 - 需要管理多个账号、减少环境混用的个人卖家或运营团队
 - 跨境电商、广告投放、社媒矩阵、联盟营销与 Web3 从业者
 - 从事浏览器自动化、反爬虫对抗、Chromium 内核定制、隐私保护与反追踪研究的开发者与研究者
 
-#### 项目地址
-[zhaotoday/fingerprint-browser](https://github.com/zhaotoday/fingerprint-browser) ⭐ 854 — 指纹浏览器、代理 IP 与开发资料汇总
+## 数据来源与引用方式
 
-#### 专业接单
-本人主攻浏览器与云手机生态应用开发，有需求的大佬请私聊 QQ：6421664。
+- **产品与报价**：优先采用厂商公开价格页。环境、设备、席位和代理流量分开计价；年付折算不是月付报价。部分链接含邀请或推广参数，“⭐ 推荐”是编者标记，不代表独立测试结果。
+- **收录口径**：浏览器栏目包含配套工具；网络服务包括历史条目和 VPN，不含移动代理清单。外部仓库按 GitHub 所有者和仓库名去重，不计本仓库。Star 是统计日快照，不是安全性或质量评分。
+- **引用**：比较结论请注明 `zhaotoday/fingerprint-browser`、章节和资料日期；单款产品价格请同时引用厂商。要保留当时的版本，在 GitHub 打开 [README.md](README.md) 后按 `y`，复制带提交号的永久链接（[GitHub 说明](https://docs.github.com/en/repositories/working-with-files/using-files/getting-permanent-links-to-files)）。
+- **纠错**：[提交问题](https://github.com/zhaotoday/fingerprint-browser/issues/new)，请附产品名、套餐、地区、币种、核对日期和公开来源，不要提交账号或订单隐私信息。
 
-#### 指纹浏览器
+## 指纹浏览器
 
 > 2027-01-01 整理。请区分窗口总数、每日启动次数和并发数。部分链接含邀请码，促销与续费价格以结算页为准。
 
-##### 国内厂商（中文界面、客服与文档友好）
+### 国内厂商（中文界面、客服与文档友好）
 
 <details>
 <summary><a href="https://roxybrowser.cn/invite/9PM9BX"><strong>Roxy 浏览器</strong></a> ⭐ 推荐</summary>
@@ -126,7 +144,7 @@
 
 </details>
 
-##### 国际厂商（英文界面为主，海外团队常用）
+### 国际厂商（英文界面为主，海外团队常用）
 
 <details>
 <summary><a href="https://multilogin.com/"><strong>Multilogin</strong></a></summary>
@@ -261,7 +279,9 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 
 </details>
 
-#### 代理
+## 代理
+
+动态住宅代理常按实际流量或预购流量包收费，静态 ISP 代理常按 IP 数和租期收费。比较时先算满足需求的最低订单总额，再看单价。[6 GB 用量怎么算](docs/browser-selection.md#每月用-6-gb-代理流量该买多大的包)
 
 > 2027-01-01 整理。按流量计费看每 GB 价格和有效期，按 IP 计费还需比较租期、带宽和共享方式。批量起价不等于小额购买价。
 
@@ -503,14 +523,17 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 
 </details>
 
-#### 云手机
+## 云手机
 - [VMOS 云手机](https://www.vmoscloud.com/invite/vmosagol49lj)
 
-#### 浏览器
+## 浏览器
 - [Hyperbrowser](https://www.hyperbrowser.ai/) — 面向 AI Agent 的云浏览器与自动化服务
 - [页问（Tabbit）](https://www.tabbit.com/) — 支持上下文问答、资料整理与任务执行的 AI 浏览器
 
-#### 网址
+## 网址
+
+仓库文档：[WebDriver 简介](docs/WebDriver%20简介.md) · [Selenium 简介](docs/Selenium%20简介.md)
+
 - [Chromium 指纹浏览器开发教程](http://tup.com.cn/booksCenter/book_10860901.html)
 - [geckodriver](https://github.com/mozilla/geckodriver) ⭐ 7,472 — 通过 Marionette 为 Firefox 提供 WebDriver Classic 接口
 - [ChromeDriver 使用入门](https://developer.chrome.google.cn/docs/chromedriver/get-started?hl=zh-cn)
@@ -524,11 +547,11 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [Chrome教程](https://www.javatiku.cn/chrome.html)
 - [内置 AI](https://developer.chrome.google.cn/docs/ai/built-in?hl=zh-cn)
 
-#### 资源导航
+## 资源导航
 - [2345 出海导航](https://www.chuhai2345.com/)
 - [Hubstudio 资源导航](https://www.hubstudio.cn/zy/)
 
-#### 检测网站
+## 检测网站
 - [Whoer](https://whoer.net/zh) — 公网 IP 与网络隐私检测
 - [BrowserScan](https://www.browserscan.net/) — 浏览器指纹、IP、WebRTC 和 DNS 检测
 - [IPPure](https://ippure.com/) — IP 地址、纯净度、风险、指纹，以及 VPN、WebRTC、DNS 泄露检测
@@ -541,7 +564,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [IPinfo](https://ipinfo.io/) — IP 地理定位、ASN、WHOIS，以及 VPN、代理、Tor 和住宅代理检测
 - [ip-find](https://ip-find.com/) — 免费查询公网 IP、归属地、ASN 与风险分，并检测 WebRTC、DNS 泄露和连通性
 
-#### 文章
+## 文章
 - [源码级反爬虫 Chromium：深度解析 CloakBrowser 的 57 个 C++ 指纹补丁与下一代浏览器伪装架构](https://www.chenxutan.com/d/2291.html)
 - [Web Scraping with Camoufox: A Developer's Complete Guide](https://decodo.com/blog/web-scraping-guide-with-camoufox)
 - [超级简单的静态住宅 IP 配置教程](https://github.com/imqixia/howtoisp) ⭐ 142 — 使用 Clash Verge 配置静态住宅 IP 的教程
@@ -579,18 +602,18 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [汝为傀儡，吾来操纵(🍄Puppeteer🍄)](https://juejin.cn/post/7379512671617679412)
 - [这款比谷歌浏览器还干净、流畅的PC浏览器，你用过吗？](https://zhuanlan.zhihu.com/p/689246360)
 
-#### B 站
+## B 站
 - [Roxy 浏览器](https://space.bilibili.com/3690978955233294?spm_id_from=333.337.0.0)
 - [AdsPower浏览器](https://space.bilibili.com/619999649)
 - [比特指纹浏览器](https://space.bilibili.com/2018852957)
 - [Hubstudio](https://space.bilibili.com/2136477373)
 - [出海OldBaby](https://space.bilibili.com/3537111699426233)
 
-#### 知乎
+## 知乎
 - [Roxy 浏览器](https://www.zhihu.com/people/roxybrowser)
 - [AdsPower指纹浏览器](https://www.zhihu.com/org/adspowerzhi-wen-liu-lan-qi)
 
-#### 视频
+## 视频
 - [chromium指纹浏览器](https://www.bilibili.com/video/BV1WgdUYdEnb)
 - [Chromium 定制](https://www.bilibili.com/video/BV1e7o2YTE5s)
 - [我做出了指纹浏览器平替](https://www.bilibili.com/video/BV1bw9VYtEWm/)
@@ -609,7 +632,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [深入浏览器内核](https://www.bilibili.com/video/BV1tj411P7dF/)
 - [我写了一个开源的指纹浏览器](https://www.bilibili.com/video/BV1uYBcY9ERL/)
 
-#### 资源集合
+## 资源集合
 
 > GitHub 数据采集于 2027-01-01。151 个外部仓库中，136 个可读取公开信息，15 个未找到公开仓库。以下各列表按 Star 降序排列，未查到的保留在分类末尾，不按 0 Star 计算。
 
@@ -622,11 +645,13 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [全球7大指纹浏览器排行榜：哪个最适合你？](https://github.com/atiharox35/fingerprint-browser-ranking) ⭐ 4 — 指纹浏览器排行整理
 - [antidetect-browser](https://github.com/hisune/antidetect-browser) ⭐ 0 — 指纹浏览器（防关联浏览器）资源整理
 
-#### 开源
+## 开源
+
+查项目时先区分用途：管理独立环境看[配置管理](#多开--环境--配置管理)，编写测试看[自动化框架](#浏览器自动化--反检测自动化框架)，分析浏览器暴露的信息看[指纹检测](#指纹检测--分析工具)。仓库公开不等于代码可以自由分发，详见[许可证核对方法](docs/browser-selection.md#公开仓库都能商用吗)。
 
 > 简介根据仓库说明和项目文档整理。部分仓库只提供客户端、接口或文档，使用和分发前请查阅各项目的许可证。
 
-##### 指纹 / 反检测浏览器（成品）
+### 指纹 / 反检测浏览器（成品）
 
 - [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) ⭐ 36,525 — 基于 Chromium 的隐私浏览器，提供源码级指纹配置和兼容 Playwright 的接口
 - [Camoucat（原 Camoufox）](https://github.com/daijro/camoucat) ⭐ 15,408 — 基于 Firefox 的开源浏览器，面向网页采集与 AI Agent
@@ -658,7 +683,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [firefox-fingerprintBrowser](https://github.com/LoseNine/firefox-fingerprintBrowser) — GitHub 未找到公开仓库
 - [invisible_firefox](https://github.com/feder-cr/invisible_firefox) — GitHub 未找到公开仓库
 
-##### 指纹 Chromium / 内核源码级定制
+### 指纹 Chromium / 内核源码级定制
 
 - [fingerprint-chromium](https://github.com/adryfish/fingerprint-chromium) ⭐ 3,446 — 基于 Ungoogled Chromium 的开源指纹浏览器
 - [ovobrowser](https://github.com/ovobrowsersupport/ovobrowser) ⭐ 1,922 — 在源码层修改指纹的 Chromium 内核
@@ -668,7 +693,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [openFpchromium](https://github.com/FPEsocrter/openFpchromium) ⭐ 57 — 开源指纹浏览器的 Chromium 开发资料
 - [chromium_fingerprint](https://github.com/xingzheseo/chromium_fingerprint) — GitHub 未找到公开仓库
 
-##### 轻量 / 嵌入式浏览器内核
+### 轻量 / 嵌入式浏览器内核
 
 - [ladybird](https://github.com/LadybirdBrowser/ladybird) ⭐ 73,367 — 真正独立实现的网页浏览器
 - [obscura](https://github.com/h4ckf0r0day/obscura) ⭐ 47,407 — 面向 AI Agent 与网页抓取的无头浏览器
@@ -679,7 +704,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [miniblink132](https://github.com/weolar/miniblink132) ⭐ 55 — 轻量浏览器内核
 - [miniblink](https://miniblink.net/index.html) — 轻量浏览器内核官网，源码见 miniblink49 与 miniblink132
 
-##### Chromium 构建 / 编译 / 部署
+### Chromium 构建 / 编译 / 部署
 
 - [ungoogled-chromium-windows](https://github.com/ungoogled-software/ungoogled-chromium-windows) ⭐ 2,726 — ungoogled-chromium 的 Windows 打包
 - [Sparticuz/chromium](https://github.com/Sparticuz/chromium) ⭐ 1,680 — 供 Serverless 平台使用的 Chromium 构建
@@ -687,14 +712,14 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [chromium-win64](https://github.com/Hibbiki/chromium-win64) ⭐ 954 — Windows x64 的 Chromium 构建
 - [docker-chromium](https://github.com/linuxserver/docker-chromium) ⭐ 424 — 可在网页里访问的 Debian 容器版 Chromium
 
-##### 常规 / 隐私浏览器
+### 常规 / 隐私浏览器
 
 - [brave-browser](https://github.com/brave/brave-browser) ⭐ 24,675 — 覆盖 Android、iOS、Linux、macOS 与 Windows 的浏览器
 - [helium](https://github.com/imputnet/helium) ⭐ 24,529 — 注重隐私与性能的网页浏览器
 - [minbrowser](https://github.com/minbrowser/min) ⭐ 9,310 — 注重速度与隐私的轻量浏览器
 - [iceraven-browser](https://github.com/fork-maintainers/iceraven-browser) ⭐ 6,666 — 基于 Firefox 的 Android 浏览器
 
-##### 浏览器自动化 / 反检测自动化框架
+### 浏览器自动化 / 反检测自动化框架
 
 - [stagehand](https://github.com/browserbase/stagehand) ⭐ 26,459 — 用来提取网页数据并与页面交互的 SDK，可从 Claude Code、Codex 等助手接入（官网 [stagehand.dev](https://www.stagehand.dev/)）
 - [automa](https://github.com/AutomaApp/automa) ⭐ 21,749 — 用积木流程自动化操作浏览器的扩展
@@ -715,14 +740,14 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [botbrowser-mcp](https://github.com/tonwe/botbrowser-mcp) ⭐ 3 — 集成 Playwright MCP 的多实例浏览器服务，支持配置管理与实例切换
 - [AutoWK](https://github.com/LoseNine/AutoWK) — GitHub 未找到公开仓库
 
-##### 自动化 + 指纹注入（with-fingerprints 系列）
+### 自动化 + 指纹注入（with-fingerprints 系列）
 
 - [puppeteer-with-fingerprints](https://github.com/bablosoft/puppeteer-with-fingerprints) ⭐ 461 — 带指纹替换的 Puppeteer 自动化封装
 - [playwright-with-fingerprints](https://github.com/bablosoft/playwright-with-fingerprints) ⭐ 346 — 带指纹替换的 Playwright 自动化封装
 - [browser-with-fingerprints](https://github.com/bablosoft/browser-with-fingerprints) ⭐ 246 — 带指纹替换的浏览器自动化封装
 - [selenium-with-fingerprints](https://github.com/bablosoft/selenium-with-fingerprints) ⭐ 135 — 带指纹替换的 Selenium 自动化封装
 
-##### 指纹生成 / 伪造库 / 数据集
+### 指纹生成 / 伪造库 / 数据集
 
 - [fingerprint-suite](https://github.com/apify/fingerprint-suite) ⭐ 2,715 — 用于爬虫匿名化的浏览器指纹工具集
 - [browserforge](https://github.com/daijro/browserforge) ⭐ 1,383 — 智能生成浏览器请求头与指纹
@@ -730,7 +755,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [chrome-fingerprints](https://github.com/Vinyzu/chrome-fingerprints) ⭐ 304 — 约 1 万条 Windows Chrome 指纹数据集
 - [fingerprint-generator](https://github.com/scrapfly/fingerprint-generator) ⭐ 187 — 浏览器指纹数据生成器
 
-##### 指纹检测 / 分析工具
+### 指纹检测 / 分析工具
 
 - [FingerprintJS](https://github.com/fingerprintjs/fingerprintjs) ⭐ 29,070 — 免费开源的浏览器指纹识别库
 - [creepjs](https://github.com/abrahamjuliot/creepjs) ⭐ 2,583 — 设备与浏览器指纹检测页面
@@ -744,7 +769,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [digital-fingerprint](https://github.com/rakeshid03/digital-fingerprint) ⭐ 17 — 用可视化方式展示浏览器指纹能收集哪些数据
 - [Firefox-FingerPrint-Analyzer](https://github.com/LoseNine/Firefox-FingerPrint-Analyzer) — GitHub 未找到公开仓库
 
-##### 多开 / 环境 / 配置管理
+### 多开 / 环境 / 配置管理
 
 - [donutbrowser](https://github.com/donutbrowser/donutbrowser) ⭐ 5,197 — 主打隐私的反检测浏览器
 - [chrome-power-app](https://github.com/zmzimpl/chrome-power-app) ⭐ 1,556 — 开源的多 Chrome 管理工具
@@ -759,17 +784,17 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [CloakBrowserDesktop](https://github.com/yt2399/CloakBrowserDesktop) ⭐ 32 — 基于 CloakBrowser 的本地浏览器环境管理桌面应用
 - [xl-browser](https://github.com/XiaoLop/xl-browser) ⭐ 7 — 指纹浏览器环境管理
 
-##### 浏览器扩展 / 插件工具
+### 浏览器扩展 / 插件工具
 
 - [chromium-web-store](https://github.com/NeverDecaf/chromium-web-store) ⭐ 3,402 — 让 ungoogled-chromium 安装并更新 Chrome 网上应用店扩展
 - [my-fingerprint](https://github.com/omegaee/my-fingerprint) ⭐ 1,550 — 支持 Chrome、Edge 和 Firefox 的指纹隐私保护扩展
 
-##### 远程 / 云浏览器
+### 远程 / 云浏览器
 
 - [neko](https://github.com/m1k1o/neko) ⭐ 22,879 — 用 Docker 自托管、通过 WebRTC 访问的虚拟浏览器
 - [BrowserBox](https://github.com/BrowserBox/BrowserBox) ⭐ 3,949 — 自托管远程浏览器隔离服务，在服务器运行 Chromium 并将会话传输到客户端
 
-##### 代理 / IP / 网络工具
+### 代理 / IP / 网络工具
 
 - [MyIP](https://github.com/jason5ng32/MyIP) ⭐ 12,680 — IP 工具箱：查地址和地理位置，检测 WebRTC / DNS 泄漏、浏览器指纹、网站可用性和网速
 - [awesome-vpn](https://github.com/awesome-vpn/awesome-vpn) ⭐ 7,350 — 每日更新的免费代理节点聚合，包含 vmess、vless、trojan 和 shadowsocks
@@ -782,13 +807,13 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [ispip](https://github.com/gsyunip/ispip) — GitHub 未找到公开仓库
 - [jichangtz-tuijian](https://github.com/myikuns/jichangtz-tuijian) — GitHub 未找到公开仓库（机场与网络服务推荐整理）
 
-##### 网络测速工具
+### 网络测速工具
 
 - [librespeed/speedtest](https://github.com/librespeed/speedtest) ⭐ 15,423 — 可自托管的 HTML5 网速测试，支持 PHP、Node 和多服务器
 - [Speed-Test](https://github.com/openspeedtest/Speed-Test) ⭐ 3,916 — 基于原生 JavaScript 和 HTML5 的网络性能测试工具
 - [cloudflare/speedtest](https://github.com/cloudflare/speedtest) ⭐ 800 — 针对 Cloudflare 边缘网络的测速组件
 
-##### 数据取证 / 调试 / 协议分析
+### 数据取证 / 调试 / 协议分析
 
 - [HackBrowserData](https://github.com/moonD4rk/HackBrowserData) ⭐ 15,166 — 从多种浏览器导出密码、Cookie 与历史记录的取证工具，面向授权安全研究
 - [hindsight](https://github.com/RyanDFIR/hindsight) ⭐ 1,584 — Chrome、Chromium 与 Firefox 的浏览器取证工具
@@ -796,7 +821,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [AI_JS_DEBUGGER](https://github.com/Valerian7/AI_JS_DEBUGGER) ⭐ 772 — 基于 Chrome DevTools 协议的 AI 辅助 JavaScript 调试与分析工具
 - [chromium-ipc-sniffer](https://github.com/tomer8007/chromium-ipc-sniffer) ⭐ 421 — 抓取 Windows 上 Chromium 进程间通信的工具
 
-##### 教程 / 资源合集 / 文档
+### 教程 / 资源合集 / 文档
 
 - [HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers) ⭐ 6,714 — 无头浏览器清单
 - [browser-fingerprinting](https://github.com/niespodd/browser-fingerprinting) ⭐ 5,192 — 反机器人系统与浏览器指纹对抗的资料整理
@@ -807,10 +832,16 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 - [Chromium_FingerPrint_Tutorial](https://github.com/LoseNine/Chromium_FingerPrint_Tutorial) — GitHub 未找到公开仓库
 - [browsers-benchmark](https://github.com/techinz/browsers-benchmark) — GitHub 未找到公开仓库
 
-#### 插件
+## 插件
 
 - [google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) ⭐ 12,146 — Chrome Manifest V3 扩展，涉及 Google 二维码与短信验证方式切换
 - [cookie-editor](https://github.com/Moustachauve/cookie-editor) ⭐ 1,851 — 创建、编辑和删除 Cookie 的浏览器扩展
 - [UserAgent-Switcher](https://github.com/ray-lothian/UserAgent-Switcher) ⭐ 1,571 — 可配置的 User-Agent 伪装扩展
 - [Chrome-proxy-helper](https://github.com/henices/Chrome-proxy-helper) ⭐ 352 — 为 Chrome 设置代理的扩展
 - [VanishMe](https://github.com/XiNian-dada/VanishMe) ⭐ 126 — 伪装浏览器指纹的隐私保护扩展
+
+## 项目地址
+[zhaotoday/fingerprint-browser](https://github.com/zhaotoday/fingerprint-browser) ⭐ 854 — 指纹浏览器、代理 IP 与开发资料汇总
+
+## 专业接单
+本人主攻浏览器与云手机生态应用开发，有需求的大佬请私聊 QQ：6421664。
