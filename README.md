@@ -245,6 +245,13 @@ Indigo X 通过桌面端代理和 Web 控制台管理环境，支持 Mimic、Ste
 </details>
 
 <details>
+<summary><a href="https://driftstack.io/zh/"><strong>Driftstack</strong></a></summary>
+
+基于 Apple WebKit 的云端 iPhone Safari 浏览器，支持 Windows 和 macOS 桌面端、17 款 iPhone 机型、按环境独立配置 SOCKS5 代理（付费套餐另支持内置 OpenVPN/WireGuard）、REST API、Python/TypeScript/Go SDK 与托管 MCP。提供 7 天免费试用（免绑卡）；付费按并发运行会话计费：Starter $59/月起，支持银行卡及 USDT/BTC/LTC 支付。 [官网定价](https://driftstack.io/zh/pricing/)
+
+</details>
+
+<details>
 <summary><a href="https://gpmlogin.com/"><strong>GPM Login</strong></a></summary>
 
 按激活设备数授权，支持本地存储、代理与 API 自动化。月租 $9/授权；买断 Starter $99（1 台）、Team-3 $209（3 台）、Team-5 $299（5 台）。
