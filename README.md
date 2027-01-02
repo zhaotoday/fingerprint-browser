@@ -550,6 +550,7 @@ BrowserAutomationStudio（BAS）用于可视化浏览器自动化；FingerprintS
 ## 资源导航
 - [2345 出海导航](https://www.chuhai2345.com/)
 - [Hubstudio 资源导航](https://www.hubstudio.cn/zy/)
+- [AntiDetect Rank 指纹浏览器对比（英文）](https://bestantidetectbrowser.com/)
 
 ## 检测网站
 - [Whoer](https://whoer.net/zh) — 公网 IP 与网络隐私检测
